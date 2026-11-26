@@ -4,6 +4,8 @@
 
 This repository contains the code to **build the dataset** (`data_preparation/`, `samples_generation/`) and to **train and evaluate the benchmark models** (`src/`, `main.py`). The dataset content, splits, sample format, channel order and licenses are documented on the [dataset card](https://huggingface.co/datasets/DailyWildfireCAN/DailyWildfireCAN). Trained checkpoints and results are on the [benchmark card](https://huggingface.co/DailyWildfireCAN/DailyWildfireCAN-Benchmark).
 
+![DailyWildfireCAN explainer](figures/dailywildfirecan_explainer.gif)
+
 ![DailyWildfireCAN overview](figures/Fig1_DailyWildfireCAN.png)
 
 ## Citation
